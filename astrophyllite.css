@@ -356,6 +356,7 @@
 }
 .astrphllt-closed { opacity:0.8; filter:grayscale(100%); }
 .astrphllt-disc { opacity:0.55; filter:grayscale(100%); }
+.astrphllt-temp { display:none; }
 
 .astscrl #sev:before {
   content:'\e94e';
