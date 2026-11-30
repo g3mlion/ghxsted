@@ -29,10 +29,12 @@
 }
 
 .astrphllt-ttl {
+  border-bottom:1px solid;
   color:rgba(var(--black),0.7);
   display:inline-block;
   font-size:32px;
   font-weight:300;
+  padding:10px 0px;
   position:relative;
 }
 .astrphllt-ttl:before {
@@ -40,7 +42,7 @@
   background:-webkit-linear-gradient(top left, rgba(var(--g2),0.95), rgba(var(--g1),0.8));
   padding:5px 50px;
   position:absolute;
-    bottom:-18px; right:-25px;
+    bottom:-10px; right:-25px;
 }
 .astrphllt-ttl:after {
   content:'2026-2027';
@@ -49,7 +51,7 @@
   font-weight:500;
   padding:5px 50px;
   position:absolute;
-    bottom:-45px; right:-70px;
+    bottom:-40px; right:-70px;
 }
 
 .astrphllt-img {
@@ -113,7 +115,7 @@
 .astrphllt-top ul { 
   background:-webkit-linear-gradient(top left, rgba(var(--lgray),0.3) 50%, rgba(var(--lgray),0));;
   border-radius:15px;
-  margin:55px 15px 0px;
+  margin:40px 15px 0px;
   padding:15px 25px 20px;
   width:40%;
 }
