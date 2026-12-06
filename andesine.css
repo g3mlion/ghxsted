@@ -116,15 +116,6 @@
   position:relative;
   z-index:5;
 }
-.andsn-tg:after {
-  content:'';
-  background:-webkit-linear-gradient(top left, rgba(var(--lgray),0), rgba(var(--dgray)));;
-  border-radius:100%;
-  height:1px; width:100px;
-  padding:0px!important;
-  position:absolute;
-    bottom:4.5px; left:275px;
-}
 
 .andesine b {
   color:rgba(var(--g2),0.85);
