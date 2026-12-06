@@ -33,7 +33,7 @@
   border-radius:100%;
   padding:2px;
   position:absolute;
-    top:50px; right:27.5px;
+    top:50px; right:28.5px;
 }
 
 .andsn-acnt {
@@ -92,7 +92,7 @@
   background:-webkit-linear-gradient(bottom left, rgba(var(--g2),0.95), rgba(var(--g1),0.8));
   padding:5px;
   position:absolute;
-    bottom:-15px; left:10px; right:-15px;
+    bottom:-15px; left:18px; right:-15px;
 }
 .andsn-dst i {
   font-size:13px;
@@ -118,11 +118,12 @@
 }
 .andsn-tg:after {
   content:'';
-  background:rgba(var(--dgray));
+  background:-webkit-linear-gradient(top left, rgba(var(--lgray),0), rgba(var(--dgray)));;
   border-radius:100%;
-  padding:2px;
+  height:1px; width:100px;
+  padding:0px!important;
   position:absolute;
-    bottom:3.5px; right:-94px;
+    bottom:4.5px; left:275px;
 }
 
 .andesine b {
