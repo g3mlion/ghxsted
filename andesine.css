@@ -19,13 +19,24 @@
   position:relative;
   width:430px;
 }
-.andesine:after {
-  content:'';
-  background:rgba(var(--dgray));
-  border-radius:100%;
-  padding:2px;
-  position:absolute;
-    top:50px; right:28.5px;
+.andesine::before {
+  content: "";
+  border-top:1px solid rgba(var(--dgray));
+  border-right:1px solid rgba(var(--dgray));
+  border-bottom:1px solid rgba(var(--dgray));
+  border-bottom-right-radius:20px;
+  border-top-right-radius:20px;
+  position: absolute;
+   top:30px; left:80%; bottom:30px; right:30px;
+}
+.andesine::after {
+  content: "";
+  border-top:1px solid rgba(var(--dgray));
+  border-bottom:1px solid rgba(var(--dgray));
+  border-image:linear-gradient(to left, rgba(var(--dgray)), rgba(var(--dgray),0))1;
+  border-top-right-radius:18px;
+  position: absolute;
+   top:30px; left:50%; bottom:30px; right:60px;
 }
 
 .andsn-acnt {
