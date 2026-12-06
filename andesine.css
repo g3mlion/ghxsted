@@ -19,14 +19,6 @@
   position:relative;
   width:430px;
 }
-.andesine:before {
-  content:'';
-  border-right:1px solid rgba(var(--dgray));
-  border-bottom:1px solid rgba(var(--dgray));
-  border-bottom-right-radius:18px;
-  position:absolute;
-    top:50px; left:75%; bottom:30px; right:30px;
-}
 .andesine:after {
   content:'';
   background:rgba(var(--dgray));
