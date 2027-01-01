@@ -165,6 +165,9 @@
   padding:0px;
 }
 
+.bixbite a {
+ color:rgba(var(--black),0.75);
+}
 .bixbite a:before {
   content:'\e920';
   color:rgba(var(--g1));
