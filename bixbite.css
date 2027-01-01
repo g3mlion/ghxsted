@@ -12,7 +12,7 @@
   line-height:25px;
   margin:50px auto;
   position:relative;
-  width:525px;
+  width:495px;
   z-index:1;
 }
 .bixbite:before {
@@ -64,8 +64,7 @@
 }
 
 .bixbite-top {
-  position:relative;
-    
+  position:relative;   
 }
 .bixbite-top:after {
   content:'';
