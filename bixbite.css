@@ -267,6 +267,7 @@
 .bixbite block {
   background:rgba(var(--lgray),0.3);
   background:linear-gradient(to bottom right, rgba(var(--g1), 0.1), rgba(var(--lgray), 0.2));
+  border:0px;
   border-radius:25px;
   color:rgba(var(--black));
   display:block;
