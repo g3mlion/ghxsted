@@ -190,15 +190,6 @@
 .bixbite span.dice-roll b {
   display:none;
 }
-.bixbite span.dice-roll:after {
-  content:'';
-  background:linear-gradient(to right bottom, rgba(var(--g2),0.2), rgba(var(--g2),0.1));
-  border-radius:5px;
-  position:absolute;
-    top:0px; left:-2px; bottom:2px; right:-5;
-  transform:rotate(-1.5deg);
-  z-index:-1;
-}
 .bixbite span.dice-roll:before {
   content:'\e93c';
   color:rgba(var(--g1));
@@ -214,4 +205,12 @@
     0 1px rgba(var(--lgray),0.9),
     1px 0 rgba(var(--lgray),0.9),
     0 -1px rgba(var(--lgray),0.9);
+}
+.bixbite span.dice-roll:after {
+  content:'';
+  background:linear-gradient(to right bottom, rgba(var(--g2),0.2), rgba(var(--g2),0.1));
+  border-radius:5px;
+  position:absolute;
+    top:0px; left:-2px; bottom:2px; right:-5;
+  transform:rotate(-1.5deg);
 }
