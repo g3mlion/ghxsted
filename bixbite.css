@@ -18,6 +18,7 @@
   padding:25px;
   position:relative;
   width:450px;
+  z-index:2;
 }
 
 .bixbite:before {
