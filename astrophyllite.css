@@ -6,8 +6,9 @@
 
 .astrophyllite {
   background:rgba(var(--white));
-  border:1px solid rgba(var(--dgray));
+  border:8px solid rgba(var(--g1),0.25);
   border-radius:25px;
+  box-shadow:0 0 0 1px rgba(var(--g2));
   color:rgba(var(--black));
   font-family:urbanist;
   font-weight:500;
